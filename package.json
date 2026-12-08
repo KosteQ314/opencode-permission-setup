@@ -1,5 +1,5 @@
 {
-  "name": "opencode-permissions",
+  "name": "opencode-permission-setup",
   "version": "0.1.0",
   "description": "OpenCode plugin that adds a permission setup command.",
   "type": "module",
