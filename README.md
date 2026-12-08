@@ -54,11 +54,10 @@ If you prefer to reference it explicitly, add its absolute path to
 
 ## Usage
 
-1. Install the plugin from its repo link, e.g. add `github:<owner>/opencode-permissions` to the `plugins` array in `opencode.json` (or use the installer).
-2. Restart OpenCode (or run `opencode service restart`).
-3. Run `/setup-perms` in a session.
-4. The agent asks the permission questions (through the TUI question flow),
-   then writes the project permissions and summarizes the changes.
+With OpenCode opened in the wanted directory type 
+```
+Install the opencode-permissions plugin from https://github.com/KosteQ314/opencode-permission-setup and then run /setup-perms to configure permissions.
+```
 
 ## Notes
 
