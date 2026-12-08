@@ -1,0 +1,21 @@
+{
+  "name": "opencode-permissions",
+  "version": "0.1.0",
+  "description": "OpenCode plugin that adds a permission setup command.",
+  "type": "module",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": [
+    "index.ts"
+  ],
+  "dependencies": {
+    "@opencode/plugin": "2.4.6"
+  },
+  "keywords": [
+    "opencode",
+    "plugin",
+    "permissions"
+  ],
+  "license": "MIT"
+}
